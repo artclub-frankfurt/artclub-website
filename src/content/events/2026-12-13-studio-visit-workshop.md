@@ -1,7 +1,7 @@
 ---
 title: Studio Visit + Workshop
 date: 2026-12-13
-time: 10 AM - 12 PM
+time: 10:00 AM - 12:00 PM
 subtitle: Maren Flösser
 lumaUrl: https://luma.com/tqbxqs5m
 registrationClosed: false
