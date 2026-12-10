@@ -5,7 +5,7 @@ time: 10:00 AM - 12:00 PM
 subtitle: Maren Flösser
 lumaUrl: https://luma.com/tqbxqs5m
 registrationClosed: false
-coverImage: ./studio-visit-creative-writing-3.png
+coverImage: ./studio-visit-creative-writing-cropped.jpg
 instagramPosts:
   - https://www.instagram.com/p/Dgsqy5EMI57/?knvt=MWZ1b3A5dWZ2Mjczdw==
 ---
