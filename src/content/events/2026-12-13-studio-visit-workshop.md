@@ -6,6 +6,8 @@ subtitle: Maren Flösser
 lumaUrl: https://luma.com/tqbxqs5m
 registrationClosed: false
 coverImage: ./studio-visit-creative-writing-3.png
+instagramPosts:
+  - https://www.instagram.com/p/Dgsqy5EMI57/?knvt=MWZ1b3A5dWZ2Mjczdw==
 ---
 We’re delighted to invite you to our next event, where we’ll be visiting artist Maren Flößer at her studio.
 
