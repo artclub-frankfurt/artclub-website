@@ -1,13 +1,14 @@
 ---
 title: Schirn Visit
 date: 2026-05-06
-time: 5:30 PM
+time: 5:30 - 7:00 PM
 subtitle: Solo Exhibition Thomas Bayrle
 lumaUrl: https://luma.com/nk0ec7lx
 registrationClosed: true
-coverImage: schirn-visit-65-4.png
-coverImageAlt: "Art Club Event Flyer for Visit at Schirn Kunsthalle Frankfurt
-  for Exhibition of Thomas Bayrle "
+coverImage: ./schirn-visit-6-5-4.png
+coverImageAlt: >-
+  Art Club Event Flyer for Visit at Schirn Kunsthalle Frankfurt for Exhibition
+  of Thomas Bayrle 
 instagramPosts:
   - https://www.instagram.com/p/DXpq-0ViJR7/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==
   - https://www.instagram.com/p/DYfMWQdCJ4w/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==
