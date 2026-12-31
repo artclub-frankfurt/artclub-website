@@ -6,8 +6,6 @@ lumaUrl: https://luma.com/v51xs1el
 registrationClosed: false
 coverImage: ./museum-giersch-visit.jpeg
 ---
-## MUSEUM GIERSCH VISIT
-
 We’re delighted to invite you to our next Art Club event!
 
 Next week, we’ll be visiting the **Museum Giersch** of Goethe University (MGGU) to explore its current exhibition, ***DEEP FIELD***, together on a guided tour.
@@ -25,4 +23,4 @@ Places are also limited this time, so make sure to register via Luma as usual.
 
 Schaumainkai 83, 60596 Frankfurt am Main
 
-++Please meet us at 4:50 PM in front of the entrance++
+**Please meet us at 4:50 PM in front of the entrance**
