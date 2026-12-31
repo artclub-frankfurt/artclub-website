@@ -10,19 +10,19 @@ coverImage: ./museum-giersch-visit.jpeg
 
 We’re delighted to invite you to our next Art Club event!
 
-Next week, we’ll be visiting the Museum Giersch of Goethe University (MGGU), where we’ve arranged a free guided tour of the current exhibition DEEP FIELD. Admission to the museum is also free with a Goethe Card. For those of you who are no longer students or don’t have a Goethe Card, the regular admission fee of €7 applies.
+Next week, we’ll be visiting the **Museum Giersch** of Goethe University (MGGU) to explore its current exhibition, ***DEEP FIELD***, together on a guided tour.
 
-We look forward to seeing you there!
-
-P.S. Get a first glimpse of the exhibition here:  
+Get a first glimpse of the exhibition here:  
 [https://www.mggu.de/ausstellungen/deep-field/Registration](https://www.mggu.de/ausstellungen/deep-field/Registration)
 
-## Registration
+## Participation
 
-Places are also limited this time. As usual, you can register via Luma.
+Admission to the museum is free with a Goethe Card. For those of you who are no longer students or don’t have a Goethe Card, the regular admission fee of €7 applies.
+
+Places are also limited this time, so make sure to register via Luma as usual.
 
 ## Meeting point
 
 Schaumainkai 83, 60596 Frankfurt am Main
 
-++At 4:50 PM in front of the entrance++
+++Please meet us at 4:50 PM in front of the entrance++
