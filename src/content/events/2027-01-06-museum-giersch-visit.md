@@ -23,4 +23,4 @@ Places are also limited this time, so make sure to register via Luma as usual.
 
 Schaumainkai 83, 60596 Frankfurt am Main
 
-**Please meet us at 4:50 PM in front of the entrance**
+**Please meet us at 4:50 PM in front of the entrance.**
