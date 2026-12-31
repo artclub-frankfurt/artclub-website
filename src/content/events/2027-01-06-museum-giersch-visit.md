@@ -8,7 +8,7 @@ coverImage: ./museum-giersch-visit.jpeg
 ---
 We’re delighted to invite you to our next Art Club event!
 
-Next week, we’ll be visiting the **Museum Giersch** of Goethe University (MGGU) to explore its current exhibition, ***DEEP FIELD***, together on a guided tour.
+Next week, we’ll be visiting the **Museum Giersch** of Goethe University (MGGU) for a guided tour of their current exhibition, ***DEEP FIELD***, where we can explore the connections between art and science.
 
 Get a first glimpse of the exhibition here:  
 [https://www.mggu.de/ausstellungen/deep-field/Registration](https://www.mggu.de/ausstellungen/deep-field/Registration)
